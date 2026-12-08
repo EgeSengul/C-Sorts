@@ -35,6 +35,6 @@ j--;
 for(int i = 0;i<n;i++){
 printf ("%d ",dizi[i]);
 }
-
+free(dizi);
 
 }
