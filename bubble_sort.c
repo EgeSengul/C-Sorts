@@ -41,7 +41,7 @@ for (int i = 0;i<n;i++){
 printf ("%d ",dizi[i]);
 
 }
-
+free(dizi);
 
 //not nested loopda i'ye 0 diyip j loopunda j=0;j<n-1-i dememek icin i=n-i'den baslatip azaltma fikri geldi aklima oyle yazdim
 
